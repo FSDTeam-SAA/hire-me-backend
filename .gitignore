@@ -18,7 +18,6 @@ build/
 *.db
 
 # IDE settings
-.vscode/
 .idea/
 
 
